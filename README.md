@@ -1,1 +1,12 @@
-# gec
+venv/
+env/
+__pycache__/
+*.pyc
+transformer/model/
+data/
+datasets/
+models/
+*.pt
+*.pth
+*.h5
+.env

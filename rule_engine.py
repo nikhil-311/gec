@@ -1,0 +1,11 @@
+torch==2.1.2
+transformers==4.38.2
+sentencepiece==0.2.0
+datasets==2.18.0
+numpy==1.26.4
+pandas==2.0.3
+scikit-learn==1.3.2
+fastapi==0.110.0
+uvicorn==0.27.1
+streamlit==1.31.1
+python-dotenv==1.0.1
